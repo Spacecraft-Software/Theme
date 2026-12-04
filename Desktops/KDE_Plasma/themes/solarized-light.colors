@@ -94,7 +94,7 @@ DecorationHover=108,113,196
 
 [Colors:Complementary]
 BackgroundNormal=238,232,213
-BackgroundAlternate=238,232,213
+BackgroundAlternate=253,246,227
 ForegroundNormal=101,123,131
 ForegroundInactive=108,113,196
 ForegroundActive=38,139,210

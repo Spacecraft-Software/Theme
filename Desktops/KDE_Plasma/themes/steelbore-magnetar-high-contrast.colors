@@ -25,7 +25,7 @@ inactiveForeground=252,138,255
 
 [Colors:Window]
 BackgroundNormal=20,20,24
-BackgroundAlternate=30,30,34
+BackgroundAlternate=40,40,45
 ForegroundNormal=255,255,255
 ForegroundInactive=252,138,255
 ForegroundActive=240,123,255
@@ -69,12 +69,12 @@ DecorationHover=252,138,255
 BackgroundNormal=240,123,255
 BackgroundAlternate=253,187,255
 ForegroundNormal=20,20,24
-ForegroundInactive=255,255,255
+ForegroundInactive=20,20,24
 ForegroundLink=20,20,24
 ForegroundVisited=20,20,24
-ForegroundNegative=255,143,143
-ForegroundNeutral=255,200,87
-ForegroundPositive=91,228,155
+ForegroundNegative=20,20,24
+ForegroundNeutral=20,20,24
+ForegroundPositive=20,20,24
 DecorationFocus=253,187,255
 DecorationHover=252,138,255
 
@@ -94,7 +94,7 @@ DecorationHover=252,138,255
 
 [Colors:Complementary]
 BackgroundNormal=40,40,45
-BackgroundAlternate=30,30,34
+BackgroundAlternate=20,20,24
 ForegroundNormal=255,255,255
 ForegroundInactive=252,138,255
 ForegroundActive=240,123,255
