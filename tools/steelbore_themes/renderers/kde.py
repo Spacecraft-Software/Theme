@@ -72,11 +72,10 @@ def _section(
     status roles carry negative/neutral/positive, and focus carries the
     decoration-focus key.
 
-    ``fills`` names the background roles the section's text sits on: its
-    normal background, plus the alternate one in the View set, where
-    alternating list rows put text on it. A text slot whose role falls below
-    the text floor on any of them becomes ``foreground`` (``_text_role``);
-    the decoration keys are non-text and keep their roles.
+    ``fills`` names both background roles of the section: KDE draws text on
+    the alternate one too (headings, alternating rows). A text slot whose
+    role falls below the text floor on either becomes ``foreground``
+    (``_text_role``); the decoration keys are non-text and keep their roles.
     """
 
     def text(role: str) -> str:
@@ -124,15 +123,18 @@ def render(theme: Theme) -> Mapping[str, str]:
         "",
     ]
 
-    # [Colors:Window] - main window chrome: canvas / surface, body text.
+    # [Colors:Window] - main window chrome: canvas, body text. The alternate
+    # (headings, alternating rows) is the alternate surface, not the surface:
+    # every text role clears 4.5:1 on it, so links and status text keep their
+    # colours on both fills (on the surface, structure and error do not).
     lines += ["[Colors:Window]"]
     lines += _section(
         theme,
         bg_normal=_rgb(theme, "background"),
-        bg_alt=_rgb(theme, "surface"),
+        bg_alt=_rgb(theme, "surface-alt"),
         fg_normal=_rgb(theme, "foreground"),
         fg_active=fg_active,
-        fills=("background",),
+        fills=("background", "surface-alt"),
     )
     lines.append("")
 
@@ -156,7 +158,7 @@ def render(theme: Theme) -> Mapping[str, str]:
         bg_alt=_rgb(theme, "background"),
         fg_normal=_rgb(theme, "foreground"),
         fg_active=fg_active,
-        fills=("surface",),
+        fills=("surface", "background"),
     )
     lines.append("")
 
@@ -195,20 +197,21 @@ def render(theme: Theme) -> Mapping[str, str]:
         bg_alt=_rgb(theme, "surface-alt"),
         fg_normal=_rgb(theme, "foreground"),
         fg_active=fg_active,
-        fills=("surface",),
+        fills=("surface", "surface-alt"),
     )
     lines.append("")
 
     # [Colors:Complementary] - the alternate surface, standing in for a
-    # secondary panel band (KDE's "complementary" colour set).
+    # secondary panel band (KDE's "complementary" colour set); its alternate
+    # is the canvas, where every text role reads (on the surface, not all do).
     lines += ["[Colors:Complementary]"]
     lines += _section(
         theme,
         bg_normal=_rgb(theme, "surface-alt"),
-        bg_alt=_rgb(theme, "surface"),
+        bg_alt=_rgb(theme, "background"),
         fg_normal=_rgb(theme, "foreground"),
         fg_active=fg_active,
-        fills=("surface-alt",),
+        fills=("surface-alt", "background"),
     )
     lines.append("")
 
@@ -220,7 +223,7 @@ def render(theme: Theme) -> Mapping[str, str]:
         bg_alt=_rgb(theme, "background"),
         fg_normal=_rgb(theme, "foreground"),
         fg_active=fg_active,
-        fills=("surface",),
+        fills=("surface", "background"),
     )
     lines.append("")
 

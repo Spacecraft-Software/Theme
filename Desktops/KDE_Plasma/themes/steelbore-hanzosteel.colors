@@ -25,7 +25,7 @@ inactiveForeground=244,185,0
 
 [Colors:Window]
 BackgroundNormal=0,0,0
-BackgroundAlternate=28,24,17
+BackgroundAlternate=12,10,6
 ForegroundNormal=245,240,230
 ForegroundInactive=244,185,0
 ForegroundActive=252,214,18
@@ -94,7 +94,7 @@ DecorationHover=244,185,0
 
 [Colors:Complementary]
 BackgroundNormal=12,10,6
-BackgroundAlternate=28,24,17
+BackgroundAlternate=0,0,0
 ForegroundNormal=245,240,230
 ForegroundInactive=244,185,0
 ForegroundActive=252,214,18
