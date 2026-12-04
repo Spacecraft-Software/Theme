@@ -69,12 +69,12 @@ DecorationHover=244,185,0
 BackgroundNormal=252,214,18
 BackgroundAlternate=252,214,18
 ForegroundNormal=0,0,0
-ForegroundInactive=245,240,230
+ForegroundInactive=0,0,0
 ForegroundLink=0,0,0
 ForegroundVisited=0,0,0
-ForegroundNegative=240,74,68
-ForegroundNeutral=247,208,42
-ForegroundPositive=91,228,155
+ForegroundNegative=0,0,0
+ForegroundNeutral=0,0,0
+ForegroundPositive=0,0,0
 DecorationFocus=252,214,18
 DecorationHover=244,185,0
 
