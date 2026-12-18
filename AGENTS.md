@@ -124,7 +124,7 @@ namespace — fix when the listings are re-published under `Spacecraft-Software`
 - **Canonical remote**: `git@github.com:Spacecraft-Software/Theme.git` (public, default branch `main`).
 - **Sync model**: this working tree is a clone. Edits become canonical only after a PR merges to `main`. There is no CI or release automation yet; `validate` is run by hand before a PR.
 - **History**: an older copy of this tree lived as a `Theme/` subfolder inside `UnbreakableMJ/Steelbore` (Mohamed's *personal* monorepo). That subfolder has been retired (PR `UnbreakableMJ/Steelbore#1`, merged 2026-05-13) and replaced with a redirect README pointing here. If you spot stale references to the monorepo path anywhere, fix them to point to `github.com/Spacecraft-Software/Theme`.
-- **Local-only files** (already in `.gitignore`, do not stage): `Chat.txt`, `.claude/settings.local.json`. `AGENTS.md` and `CLAUDE.md` are **tracked** (Standard §5.7).
+- **Local-only files** (already in `.gitignore`, do not stage): `Chat.txt`, `.claude/settings.local.json`. `AGENTS.md` is **tracked** and is the only agent context file; there is no `CLAUDE.md` (Standard §5.7).
 - **Governance docs**: `CONTRIBUTING.md` (engineering/UX rules) and `SECURITY.md` (vulnerability reporting) are the authoritative project policies.
 - **Line endings**: all text files are LF (§6.5). `.gitattributes` declares `* text=auto eol=lf`; `.editorconfig` carries the same rule to editors.
 - **Licensing**: software (generator, shell modules, extension manifests) is `GPL-3.0-or-later`; prose (`README.md`, `INSTALL.md`, `tools/README.md`) is `CC-BY-SA-4.0`. Files that cannot carry a header (JSON, images, archives) are covered by the repo-root `REUSE.toml`; `reuse lint` must pass.
