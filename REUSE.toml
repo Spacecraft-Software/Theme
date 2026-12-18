@@ -21,7 +21,6 @@ path = [
   "**/README.md",
   "**/INSTALL.md",
   "AGENTS.md",
-  "CLAUDE.md",
   "CONTRIBUTING.md",
   "SECURITY.md",
   "NOTICE.md",
